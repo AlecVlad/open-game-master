@@ -1,83 +1,2011 @@
-RogueDanceProbe v4 initialized at 2026-11-27T19:17:57.994Z
-Output: D:/SteamLibrary/steamapps/common/Deep Rock Galactic RogueCore/RogueCore/Saved/RogueCore_DanceProbe_v4_2026-11-27T19-17-57-994Z.txt
-J = targeted scan | L = save report
-Five Reclaimers included: Guardian, Falconer, Retcon, Spotter, Slicer.
+RogueDanceProbe v5 initialized at 2026-11-27T19:29:12.850Z
+Output=D:/SteamLibrary/steamapps/common/Deep Rock Galactic RogueCore/RogueCore/Saved/RogueCore_DanceProbe_v5_2026-11-27T19-29-12-850Z.txt
+J=start Ramrod music-zone monitoring | L=save | K=stop monitoring
+Expected user action: E at music player, then leave and re-enter music range. No manual dance.
 
-============================================================================
-ROGUE CORE DANCE PROBE v4 | SCAN #1 | 2026-11-27T19:18:40.160Z
-UE4SS=1.0.0 | config=Game__Shipping__Win64
-Game=D:/SteamLibrary/steamapps/common/Deep Rock Galactic RogueCore/RogueCore
-READ-ONLY. No gameplay functions are called. No state is written.
-SCOPE: dances on Ramrod Space Rig only; victory screens/salutes/loading sequences excluded.
-API AVAILABILITY
-  FindAllInstancesOfClass=undefined
-  FindAllOf=function
-  HookUFunction=function
-  RegisterHook=function
-  GetProperty=function
-  writeFile=function
-  Selected search API=all via FindAllOf (legacy alias)
+============================================================
+ROGUE CORE MUSIC-ZONE DANCE PROBE v5 | 2026-11-27T19:29:30.194Z
+SCOPE: Ramrod music-player automatic dance only. No manual dance action exists/is expected.
+TEST FLOW: press J first -> press E at the music player -> leave music range -> return -> press L.
+READ-ONLY: no CallFunction, no gameplay invocation, no property writes.
+Search API=FindAllOf (legacy alias) | HookUFunction=function | setInterval=function
 
-SPACE RIG CHARACTER DISCOVERY
-Scope: LVL_Ramrod_MAIN and SLVL_Ramrod_GYM_Default only
-CLASS Guardian / BP_GuardianCharacter_C => 1 loaded object(s)
-  Space Rig instances for Guardian: 0
-CLASS Falconer / BP_FalconeerCharacter_C => 1 loaded object(s)
-  Space Rig instances for Falconer: 0
-CLASS Retcon / BP_RetconCharacter_C => 3 loaded object(s)
-  SPACE RIG INSTANCE Retcon | BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477099
-    COMPONENT Mesh | SkeletalMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477099.CharacterMesh0
-    ANIM INSTANCE Mesh | ABP_TP_Dwarf_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477099.CharacterMesh0.ABP_TP_Dwarf_C_2147477097
-    COMPONENT FPMesh | FirstPersonSkeletalMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477099.FPMesh
-    ANIM INSTANCE FPMesh | ABP_FP_Dwarf_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477099.FPMesh.ABP_FP_Dwarf_C_2147477094
-    DanceMove=19 | IsDancing=true
-  SPACE RIG INSTANCE Retcon | BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147473622
-    COMPONENT Mesh | SkeletalMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147473622.CharacterMesh0
-    COMPONENT FPMesh | FirstPersonSkeletalMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147473622.FPMesh
-    DanceMove=-1 | IsDancing=false
-  Space Rig instances for Retcon: 2
-CLASS Spotter / BP_SpotterCharacter_C => 1 loaded object(s)
-  Space Rig instances for Spotter: 0
-CLASS Slicer / BP_SlicerCharacter_C => 1 loaded object(s)
-  Space Rig instances for Slicer: 0
-BASE PlayerCharacter => 12 loaded object(s)
-  SPACE RIG PlayerCharacter | BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477099
-    DanceMove=19 | IsDancing=true
-  SPACE RIG PlayerCharacter | BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147473622
-    DanceMove=-1 | IsDancing=false
-  Space Rig PlayerCharacter instances: 2
-ANIM CLASS ABP_TP_Dwarf_C => 2 loaded object(s)
-  SPACE RIG ABP_TP_Dwarf_C | ABP_TP_Dwarf_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477099.CharacterMesh0.ABP_TP_Dwarf_C_2147477097
-  SPACE RIG ABP_TP_Dwarf_C | ABP_TP_Dwarf_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147473622.CharacterMesh0.ABP_TP_Dwarf_C_2147473621
-  Space Rig ABP_TP_Dwarf_C instances: 2
-ANIM CLASS ABP_FP_Dwarf_C => 2 loaded object(s)
-  SPACE RIG ABP_FP_Dwarf_C | ABP_FP_Dwarf_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477099.FPMesh.ABP_FP_Dwarf_C_2147477094
-  SPACE RIG ABP_FP_Dwarf_C | ABP_FP_Dwarf_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147473622.FPMesh.ABP_FP_Dwarf_C_2147473618
-  Space Rig ABP_FP_Dwarf_C instances: 2
+FIVE RECLAIMER CLASS DISCOVERY (class may be loaded without a live hub instance)
+CLASS Guardian / BP_GuardianCharacter_C loaded=1
+  LIVE HUB INSTANCES=0
+CLASS Falconer / BP_FalconeerCharacter_C loaded=1
+  LIVE HUB INSTANCES=0
+CLASS Retcon / BP_RetconCharacter_C loaded=2
+  HUB INSTANCE Retcon | BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039
+  LIVE HUB INSTANCES=1
+CLASS Spotter / BP_SpotterCharacter_C loaded=1
+  LIVE HUB INSTANCES=0
+CLASS Slicer / BP_SlicerCharacter_C loaded=1
+  LIVE HUB INSTANCES=0
 
-TARGET UFUNCTION DISCOVERY
-Only exact dance-state / character-montage targets are considered.
-Function objects returned=30744; inspected=26000
-TARGET FOUND Function /Script/RogueCore.PlayerCharacter:OnRep_DanceMove
+HUB ACTOR / MUSIC SOURCE CANDIDATES
+QUERY Actor total=5086
+  CANDIDATE Actor | AmbientSound /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AmbientSound_1
+  CANDIDATE Actor | AmbientSound /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AmbientSound_3
+  CANDIDATE Actor | AmbientSound /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AmbientSound_4
+  CANDIDATE Actor | AmbientSound /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AmbientSound_6
+  CANDIDATE Actor | AmbientSound /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AmbientSound_82
+  CANDIDATE Actor | AmbientSound /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Amb_IntBay_Cue2
+  CANDIDATE Actor | AmbientSound /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Amb_IntBay_Cue2_1
+  CANDIDATE Actor | AmbientSound /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Amb_IntBay_Cue2_2
+  CANDIDATE Actor | AmbientSound /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Amb_IntBay_Cue_2
+  CANDIDATE Actor | AmbientSound /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Ambience_Centrum_Cue
+  CANDIDATE Actor | AmbientSound /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Ambience_ExtBays_Cue_2
+  CANDIDATE Actor | AmbientSound /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.SpaceRigAmbienceC_Cue_8
+  CANDIDATE Actor | BP_JukeBox_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1
+  CANDIDATE Actor | BP_Speaker_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2
+  CANDIDATE Actor | BP_Speaker_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3
+  CANDIDATE Actor | AudioVolume /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AudioVolume_1
+  CANDIDATE Actor | AudioVolume /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.CargoAudioVolume
+  CANDIDATE Actor | AudioVolume /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.CentrumAudioVolume
+  CANDIDATE Actor | AudioVolume /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.CentrumAudioVolume_5
+  CANDIDATE Actor | AudioVolume /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.CentrumAudioVolume_6
+  CANDIDATE Actor | AudioVolume /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.DropPodHangarAudioVolume
+  CANDIDATE Actor | AudioVolume /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.ExtBayAudioVolume
+  CANDIDATE Actor | AudioVolume /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.IntBayAudioVolume2
+  CANDIDATE Actor | AudioVolume /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.IntBayAudioVolume2_0
+  CANDIDATE Actor | AudioVolume /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.IntBayAudioVolume2_1
+  CANDIDATE Actor | AudioVolume /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.IntBayAudioVolume2_2
+  CANDIDATE Actor | AudioVolume /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.IntBayAudioVolume2_3
+  CANDIDATE Actor | AudioVolume /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.IntBayAudioVolume2_4
+  CANDIDATE Actor | AudioVolume /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.IntBayAudioVolume2_5
+  CANDIDATE Actor | BP_AchievementTriggerBox_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_AchievementTriggerBox_C_1
+  CANDIDATE Actor | BP_RamrodSpacerig_BarWindowShield_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_SpaceRig_Bar_BlastDoors_C_1
+  CANDIDATE Actor | BP_Phys_Barrel01_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_0
+  CANDIDATE Actor | BP_Phys_Barrel01_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_1
+  CANDIDATE Actor | BP_Phys_Barrel01_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_2
+  CANDIDATE Actor | BP_Phys_Barrel01_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_3
+  CANDIDATE Actor | BP_Phys_Barrel01_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_4
+  CANDIDATE Actor | BP_Phys_Barrel01_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_5
+  CANDIDATE Actor | BP_ShoutTrigger_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_ShoutTrigger_C_1
+  CANDIDATE Actor | Bartender_C /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1
+  HUB CANDIDATES=39 (listing cap=160)
+QUERY AudioComponent total=84
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AmbientSound_1.AudioComponent0
+    Sound=SoundWave /Game/Audio/BXE/SFX/Ramrod/Ambience/Engine/RR_ShipEngine_Loop.RR_ShipEngine_Loop | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AmbientSound_3.AudioComponent0
+    Sound=SoundCue /Game/Audio/Music/SpaceRigMusic/Ambience_Music_Cue.Ambience_Music_Cue | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AmbientSound_4.AudioComponent0
+    Sound=SoundWave /Game/Audio/BXE/SFX/Ramrod/Ambience/Engine/RR_DropPodEngine.RR_DropPodEngine | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AmbientSound_6.AudioComponent0
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Engine/RR_DropPodEngine_Steam_MS.RR_DropPodEngine_Steam_MS | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AmbientSound_82.AudioComponent0
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/CommandBay/AMB_Ramrod_Cockpit_MS.AMB_Ramrod_Cockpit_MS | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Amb_IntBay_Cue2.AudioComponent0
+    Sound=SoundCue /Game/Audio/BXE/SFX/Ramrod/Ambience/Ramrod_Amb_IntBay_Cue.Ramrod_Amb_IntBay_Cue | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Amb_IntBay_Cue2_1.AudioComponent0
+    Sound=SoundCue /Game/Audio/BXE/SFX/Ramrod/Ambience/Ramrod_Amb_IntBay_Cue.Ramrod_Amb_IntBay_Cue | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Amb_IntBay_Cue2_2.AudioComponent0
+    Sound=SoundCue /Game/Audio/BXE/SFX/Ramrod/Ambience/Ramrod_Amb_IntBay_Cue.Ramrod_Amb_IntBay_Cue | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Amb_IntBay_Cue_2.AudioComponent0
+    Sound=SoundCue /Game/Audio/BXE/SFX/Ramrod/Ambience/Ramrod_Amb_IntBay_Cue.Ramrod_Amb_IntBay_Cue | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Ambience_Centrum_Cue.AudioComponent0
+    Sound=SoundCue /Game/Audio/BXE/SFX/Ramrod/Ambience/Ramrod_Ambience_Centrum_Cue.Ramrod_Ambience_Centrum_Cue | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Ambience_ExtBays_Cue_2.AudioComponent0
+    Sound=SoundCue /Game/Audio/BXE/SFX/Ramrod/Ambience/Ramrod_Ambience_Cargo_Cue.Ramrod_Ambience_Cargo_Cue | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.SpaceRigAmbienceC_Cue_8.AudioComponent0
+    Sound=SoundCue /Game/Audio/SFX/SpaceRig/SpaceRigAmbienceC_Cue.SpaceRigAmbienceC_Cue | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Terminals/AMB_GlitchGenerator_MS.AMB_GlitchGenerator_MS | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_AntigravityZone_C_1.AudioInside
+    Sound=SoundCue /Game/Audio/BXE/SFX/Equipment/GravityLift/TMP_GravityLift_Inside_Cue.TMP_GravityLift_Inside_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_AntigravityZone_Ramrod_PromotionHall_C_1.AudioInside
+    Sound=SoundCue /Game/Audio/BXE/SFX/Equipment/GravityLift/TMP_GravityLift_Inside_Cue.TMP_GravityLift_Inside_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_CheatConsole_0.AMB_RR_Computers_Idle_MSS
+    Sound=null | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.AudioBack
+    Sound=null | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.AudioCenter
+    Sound=null | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.AudioFront
+    Sound=null | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.AudioLeft
+    Sound=null | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.AudioRight
+    Sound=null | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnhancementsConsole_C_1.AMB_RR_Computers_Idle_MSS
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+    Sound=null | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PromotionHallMachine_C_1.PromotionMusic
+    Sound=MetaSoundSource /Game/Audio/Music/Music_02/RC_Music_Ramrod/ST_RC6_Promotion_MS.ST_RC6_Promotion_MS | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PromotionHallMachine_C_1.RoomMusic
+    Sound=MetaSoundSource /Game/Audio/Music/Music_02/RC_Music_Ramrod/ST_RC6_MemorialHall_Loop_MS.ST_RC6_MemorialHall_Loop_MS | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Blocked_Cue
+    Sound=MetaSoundSource /Game/Audio/Characters/Voices/MOP-C/VA_MOP-C_PathBlocked_MS.VA_MOP-C_PathBlocked_MS | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Idle_Cue
+    Sound=SoundCue /Game/Audio/BXE/SFX/Ramrod/CleanerBot/CleanerBot_Idle_Cue_TEMP.CleanerBot_Idle_Cue_TEMP | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Petted_Cue
+    Sound=MetaSoundSource /Game/Audio/Characters/Voices/MOP-C/VA_MOP-C_ReceivePets_MS.VA_MOP-C_ReceivePets_MS | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Ridden_Cue
+    Sound=MetaSoundSource /Game/Audio/Characters/Voices/MOP-C/VA_MOP-C_RiddenByReclaimer_MS.VA_MOP-C_RiddenByReclaimer_MS | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_0.AMB_RR_Computers_Idle_MSS
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_0.SimpleConstant_steam_cue
+    Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_1.AMB_RR_Computers_Idle_MSS
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_1.SimpleConstant_steam_cue
+    Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.AMB_RR_Computers_Idle_MSS
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+    Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_3.AMB_RR_Computers_Idle_MSS
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_3.SimpleConstant_steam_cue
+    Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+    Sound=null | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+    Sound=null | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Terminal_Intercom_C_0.AMB_RR_Computers_Idle_MSS
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Terminal_Manual_GEN_VARIABLE_BP_Terminal_Manual_C_CAT_216.AMB_RR_Computers_Idle_MSS
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Terminal_Manual_GEN_VARIABLE_BP_Terminal_Manual_C_CAT_218.AMB_RR_Computers_Idle_MSS
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Terminal_Manual_GEN_VARIABLE_BP_Terminal_Manual_C_CAT_220.AMB_RR_Computers_Idle_MSS
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Terminal_Manual_GEN_VARIABLE_BP_Terminal_Manual_C_CAT_222.AMB_RR_Computers_Idle_MSS
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.loadout_terminal_C_1.AMB_RR_Computers_Idle_MSS
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | Active=true | Playing=null
+  CANDIDATE AudioComponent | FSDAudioComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.BP_Fittness_Activity_Deadlift_C_1.MS_Deadlift_MetalRattle
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Gym/Deadlift/MS_RR_Deadlift_MetalRattle.MS_RR_Deadlift_MetalRattle | Active=false | Playing=null
+  CANDIDATE AudioComponent | FSDAudioComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.BP_Fittness_Activity_Squat_C_2.MS_Metal_Shake
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Gym/Squat/MS_RR_Gym_Squat_Shake_Lp.MS_RR_Gym_Squat_Shake_Lp | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.ShieldRegenAudio
+    Sound=null | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.AudioComponent_2147476499
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Environment/Droppod/Droppod_Ready_DoorInner_Close_MS.Droppod_Ready_DoorInner_Close_MS | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147476156
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/IceSlide_Cue.IceSlide_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473847
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473846
+    Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473833
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473818
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.AudioComponent_2147473817
+    Sound=MetaSoundSource /Game/Audio/BXE/SFX/Environment/Droppod/Droppod_EscapeStage_DoorMid_Close_MS.Droppod_EscapeStage_DoorMid_Close_MS | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473810
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PlayerController_SpaceRig_C_2147480161.AudioComponent_2147473809
+    Sound=SoundWave /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/RC_FVA_WakeUp_Cabin_Ramrod_11.RC_FVA_WakeUp_Cabin_Ramrod_11 | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473808
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473807
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473806
+    Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Stereo/FoleyBody_HandSwipe_Stereo_Cue.FoleyBody_HandSwipe_Stereo_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473801
+    Sound=SoundCue /Game/Audio/SFX/Characters/Sliding/DwarfSliding_LongLoop_01_Cue.DwarfSliding_LongLoop_01_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473798
+    Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/FoleyBodyMoveVariation_Cue.FoleyBodyMoveVariation_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473797
+    Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473796
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473795
+    Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/JumpLanding/Generic/FoleyBody_Land_Stereo_Cue.FoleyBody_Land_Stereo_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473794
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473793
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473789
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473788
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473787
+    Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473786
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473785
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473784
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473783
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473782
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | Active=false | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473781
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | Active=true | Playing=null
+  CANDIDATE AudioComponent | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473780
+    Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | Active=true | Playing=null
+  HUB CANDIDATES=77 (listing cap=160)
+QUERY SphereComponent total=29
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_ChalkBucket_C_1.Sphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.KillSphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_0.Sphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_1.Sphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_10.Sphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_2.Sphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_3.Sphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_4.Sphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_5.Sphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_6.Sphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_7.Sphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_8.Sphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_9.Sphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.DanceSphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PromotionHallMachine_C_1.KneelUsableCollision1
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PromotionHallMachine_C_1.KneelUsableCollision2
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PromotionHallMachine_C_1.KneelUsableCollision3
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PromotionHallMachine_C_1.PromotionUsableCollision
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Blocked_Collider
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Petting_Collider
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_rogueCore_RunSelection_C_0.UseCollision
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_ShoutTrigger_C_1.Trigger
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.SkeletalMeshActor_3.Sphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.Sphere
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.SphereCollision
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_SpacerigSpectator_C_2147480155.CollisionComponent0
+  CANDIDATE SphereComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.UsableCollision
+  HUB CANDIDATES=27 (listing cap=160)
+QUERY BoxComponent total=138
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_AchievementTriggerBox_C_1.Box
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_0.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_1.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_10.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_11.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_12.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_13.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_14.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_15.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_16.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_17.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_18.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_19.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_2.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_20.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_21.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_22.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_23.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_24.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_25.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_26.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_3.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_4.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_5.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_6.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_7.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_8.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_9.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.InSidePodSoundControl
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.Box
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.DanceBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.PlayerTrigger
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PickaxeTerminal_C_1.PlayerTrigger
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PromotionHallMachine_C_1.WindowShield CollisionTrigger 
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_SpaceRig_Bar_BlastDoors_C_1.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_SpaceRig_Bar_BlastDoors_C_1.TriggerBox1
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_SpaceRig_Bar_BlastDoors_C_1.TriggerBox2
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_SpaceRigTunnel_Door02_C_1.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_SpaceRigTunnel_Door_Ascension_C_1.TriggerBox
+  CANDIDATE BoxComponent | BoxComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.SquareCollision
+  HUB CANDIDATES=40 (listing cap=160)
+QUERY CapsuleComponent total=42
+  CANDIDATE CapsuleComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_AntigravityZone_C_1.CapsuleEnterTrigger
+  CANDIDATE CapsuleComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_AntigravityZone_Ramrod_PromotionHall_C_1.CapsuleEnterTrigger
+  CANDIDATE CapsuleComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_0.BarrelRiderCollission
+  CANDIDATE CapsuleComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_0.UseCapsule
+  CANDIDATE CapsuleComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_1.BarrelRiderCollission
+  CANDIDATE CapsuleComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_1.UseCapsule
+  CANDIDATE CapsuleComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_2.BarrelRiderCollission
+  CANDIDATE CapsuleComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_2.UseCapsule
+  CANDIDATE CapsuleComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_3.BarrelRiderCollission
+  CANDIDATE CapsuleComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_3.UseCapsule
+  CANDIDATE CapsuleComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_4.BarrelRiderCollission
+  CANDIDATE CapsuleComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_4.UseCapsule
+  CANDIDATE CapsuleComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_5.BarrelRiderCollission
+  CANDIDATE CapsuleComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_5.UseCapsule
+  CANDIDATE CapsuleComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Crate_F_C_1.BarrelRiderCollission
+  HUB CANDIDATES=15 (listing cap=160)
+QUERY PrimitiveComponent total=5644
+  CANDIDATE PrimitiveComponent | BrushComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AudioVolume_1.BrushComponent0
+  CANDIDATE PrimitiveComponent | BrushComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.CargoAudioVolume.BrushComponent0
+  CANDIDATE PrimitiveComponent | BrushComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.CentrumAudioVolume.BrushComponent0
+  CANDIDATE PrimitiveComponent | BrushComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.CentrumAudioVolume_5.BrushComponent0
+  CANDIDATE PrimitiveComponent | BrushComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.CentrumAudioVolume_6.BrushComponent0
+  CANDIDATE PrimitiveComponent | BrushComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.DropPodHangarAudioVolume.BrushComponent0
+  CANDIDATE PrimitiveComponent | BrushComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.ExtBayAudioVolume.BrushComponent0
+  CANDIDATE PrimitiveComponent | BrushComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.IntBayAudioVolume2.BrushComponent0
+  CANDIDATE PrimitiveComponent | BrushComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.IntBayAudioVolume2_0.BrushComponent0
+  CANDIDATE PrimitiveComponent | BrushComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.IntBayAudioVolume2_1.BrushComponent0
+  CANDIDATE PrimitiveComponent | BrushComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.IntBayAudioVolume2_2.BrushComponent0
+  CANDIDATE PrimitiveComponent | BrushComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.IntBayAudioVolume2_3.BrushComponent0
+  CANDIDATE PrimitiveComponent | BrushComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.IntBayAudioVolume2_4.BrushComponent0
+  CANDIDATE PrimitiveComponent | BrushComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.IntBayAudioVolume2_5.BrushComponent0
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_AchievementTriggerBox_C_1.Box
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_0.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_1.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_10.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_11.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_12.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_13.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_14.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_15.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_16.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_17.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_18.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_19.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_2.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_20.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_21.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_22.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_23.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_24.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_25.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_26.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_3.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_4.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_5.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_6.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_7.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_8.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Bulkhead01_C_9.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.InSidePodSoundControl
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.Box
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.DanceBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.PlayerTrigger
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PickaxeTerminal_C_1.PlayerTrigger
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PromotionHallMachine_C_1.WindowShield CollisionTrigger 
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_SpaceRig_Bar_BlastDoors_C_1.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_SpaceRig_Bar_BlastDoors_C_1.TriggerBox1
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_SpaceRig_Bar_BlastDoors_C_1.TriggerBox2
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_SpaceRigTunnel_Door02_C_1.TriggerBox
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_SpaceRigTunnel_Door_Ascension_C_1.TriggerBox
+  CANDIDATE PrimitiveComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_AntigravityZone_C_1.CapsuleEnterTrigger
+  CANDIDATE PrimitiveComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_AntigravityZone_Ramrod_PromotionHall_C_1.CapsuleEnterTrigger
+  CANDIDATE PrimitiveComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_0.BarrelRiderCollission
+  CANDIDATE PrimitiveComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_0.UseCapsule
+  CANDIDATE PrimitiveComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_1.BarrelRiderCollission
+  CANDIDATE PrimitiveComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_1.UseCapsule
+  CANDIDATE PrimitiveComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_2.BarrelRiderCollission
+  CANDIDATE PrimitiveComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_2.UseCapsule
+  CANDIDATE PrimitiveComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_3.BarrelRiderCollission
+  CANDIDATE PrimitiveComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_3.UseCapsule
+  CANDIDATE PrimitiveComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_4.BarrelRiderCollission
+  CANDIDATE PrimitiveComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_4.UseCapsule
+  CANDIDATE PrimitiveComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_5.BarrelRiderCollission
+  CANDIDATE PrimitiveComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_5.UseCapsule
+  CANDIDATE PrimitiveComponent | CapsuleComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Crate_F_C_1.BarrelRiderCollission
+  CANDIDATE PrimitiveComponent | SkeletalMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_SpaceRig_Bar_BlastDoors_C_1.Mesh_Door
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_ChalkBucket_C_1.Sphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.KillSphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_0.Sphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_1.Sphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_10.Sphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_2.Sphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_3.Sphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_4.Sphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_5.Sphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_6.Sphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_7.Sphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_8.Sphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnergyDrink_C_9.Sphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.DanceSphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PromotionHallMachine_C_1.KneelUsableCollision1
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PromotionHallMachine_C_1.KneelUsableCollision2
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PromotionHallMachine_C_1.KneelUsableCollision3
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PromotionHallMachine_C_1.PromotionUsableCollision
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Blocked_Collider
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Petting_Collider
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_rogueCore_RunSelection_C_0.UseCollision
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_ShoutTrigger_C_1.Trigger
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.SkeletalMeshActor_3.Sphere
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.SM_EliteDropPod_BarrierCannon
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.SM_EliteDropPod_BarrierCannon_Collider
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.Jukebox
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.SM_SpaceRig_Jukebox_B
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.SM_Speaker_FL
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.SM_Speaker_FR
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_0.StaticMeshComponent0
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_1.StaticMeshComponent0
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_2.StaticMeshComponent0
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_3.StaticMeshComponent0
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_4.StaticMeshComponent0
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Phys_Barrel01_C_5.StaticMeshComponent0
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.SM_Speaker
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.SM_Speaker
+  CANDIDATE PrimitiveComponent | TextRenderComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_ShoutTrigger_C_1.TextRender
+  CANDIDATE PrimitiveComponent | WidgetComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.Widget1
+  CANDIDATE PrimitiveComponent | WidgetComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.Widget2
+  CANDIDATE PrimitiveComponent | WidgetComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.Widget3
+  CANDIDATE PrimitiveComponent | WidgetComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.Widget4
+  CANDIDATE PrimitiveComponent | WidgetComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.Widget5
+  CANDIDATE PrimitiveComponent | WidgetComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.Widget_Display
+  CANDIDATE PrimitiveComponent | BoxComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.SquareCollision
+  CANDIDATE PrimitiveComponent | SkeletalMeshComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.Arm1
+  CANDIDATE PrimitiveComponent | SkeletalMeshComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.Arm2
+  CANDIDATE PrimitiveComponent | SkeletalMeshComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.Arm3
+  CANDIDATE PrimitiveComponent | SkeletalMeshComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.Arm4
+  CANDIDATE PrimitiveComponent | SkeletalMeshComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.OmegaArm0
+  CANDIDATE PrimitiveComponent | SkeletalMeshComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.OmegaArm1
+  CANDIDATE PrimitiveComponent | SkeletalMeshComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.SkeletalMesh
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.Sphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.SphereCollision
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.Counter
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.Plane_PureBlack
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.BP_Fittness_Activity_Deadlift_C_1.SM_Barbell_Movable
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.BP_Fittness_Activity_Deadlift_C_1.SM_Barbell_Staic
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.BP_Fittness_Activity_Squat_C_2.SM_GymGear_BarbellRack
+  CANDIDATE PrimitiveComponent | WidgetComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.BP_Fittness_Activity_Curls_C_5.PlayableProgressbarWidgetFirst
+  CANDIDATE PrimitiveComponent | WidgetComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.BP_Fittness_Activity_Curls_C_5.PlayableProgressbarWidgetSecond
+  CANDIDATE PrimitiveComponent | WidgetComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.BP_Fittness_Activity_Shoulders_C_2.PlayableProgressbarWidgetFirst
+  CANDIDATE PrimitiveComponent | StaticMeshComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_FSDCameraManager_C_2147480159.PhysicalSphere
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_SpacerigSpectator_C_2147480155.CollisionComponent0
+  CANDIDATE PrimitiveComponent | SphereComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.UsableCollision
+  CANDIDATE PrimitiveComponent | FirstPersonSkeletalMeshComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.OmegaArm0.FirstPersonSkeletalMeshComponent_2147476498
+  CANDIDATE PrimitiveComponent | FirstPersonSkeletalMeshComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.OmegaArm1.FirstPersonSkeletalMeshComponent_2147476494
+  CANDIDATE PrimitiveComponent | NiagaraComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.NiagaraComponent_2147473800
+  CANDIDATE PrimitiveComponent | NiagaraComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.Bartender_C_1.NiagaraComponent_2147473799
+  HUB CANDIDATES=138 (listing cap=160)
+
+TARGET HOOK INSTALLATION
+Function objects available=30744
 HOOK REGISTERED /Script/RogueCore.PlayerCharacter:OnRep_DanceMove | ids=1,2
-TARGET FOUND Function /Script/RogueCore.PlayerCharacter:OnRep_IsDancing
 HOOK REGISTERED /Script/RogueCore.PlayerCharacter:OnRep_IsDancing | ids=3,4
-TARGET FOUND Function /Script/Engine.Character:PlayAnimMontage
 HOOK REGISTERED /Script/Engine.Character:PlayAnimMontage | ids=5,6
-TARGET FOUND Function /Script/Engine.AnimInstance:Montage_Play
 HOOK REGISTERED /Script/Engine.AnimInstance:Montage_Play | ids=7,8
-TARGET FOUND Function /Script/Engine.AnimInstance:Montage_PlayWithBlendIn
 HOOK REGISTERED /Script/Engine.AnimInstance:Montage_PlayWithBlendIn | ids=9,10
-TARGET FOUND Function /Script/Engine.AnimInstance:PlaySlotAnimationAsDynamicMontage
 HOOK REGISTERED /Script/Engine.AnimInstance:PlaySlotAnimationAsDynamicMontage | ids=11,12
+HOOK REGISTERED /Script/Engine.Actor:ReceiveActorBeginOverlap | ids=13,13
+HOOK REGISTERED /Script/Engine.Actor:ReceiveActorEndOverlap | ids=14,14
+TARGET NOT FOUND /Script/Engine.ActorComponent:ReceiveComponentBeginOverlap
+TARGET NOT FOUND /Script/Engine.ActorComponent:ReceiveComponentEndOverlap
+HOOK REGISTERED /Script/Engine.AudioComponent:Play | ids=15,16
+HOOK REGISTERED /Script/Engine.AudioComponent:Stop | ids=17,18
+HOOK REGISTERED /Script/Engine.AudioComponent:FadeIn | ids=19,20
+HOOK REGISTERED /Script/Engine.AudioComponent:FadeOut | ids=21,22
+HOOK REGISTERED /Script/Engine.AudioComponent:SetSound | ids=23,24
 
-SUMMARY
-Search mode=all via FindAllOf (legacy alias)
-Targets considered=6
-Hooks registered=6
-Space Rig calls captured=0
-Calls ignored outside Space Rig=0
-To test: while on Ramrod, perform a normal dance, then press L to save.
-For all five Reclaimers, repeat after switching the selected class.
-Report=D:/SteamLibrary/steamapps/common/Deep Rock Galactic RogueCore/RogueCore/Saved/RogueCore_DanceProbe_v4_2026-11-27T19-17-57-994Z.txt
-============================================================================
+INITIAL STATE SNAPSHOT BEFORE PLAYER TEST
+CHARACTER BASELINE | 2026-11-27T19:29:31.557Z
+  Reclaimer=Retcon | Class=BlueprintGeneratedClass /Game/Character/Reclaimers/BP_RetconCharacter.BP_RetconCharacter_C
+  Actor=BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039
+  DanceMove=-1 | IsDancing=false
+  Source=initial scan before E/music test
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AmbientSound_1.AudioComponent0
+  Sound=SoundWave /Game/Audio/BXE/SFX/Ramrod/Ambience/Engine/RR_ShipEngine_Loop.RR_ShipEngine_Loop | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1.5 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AmbientSound_3.AudioComponent0
+  Sound=SoundCue /Game/Audio/Music/SpaceRigMusic/Ambience_Music_Cue.Ambience_Music_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AmbientSound_4.AudioComponent0
+  Sound=SoundWave /Game/Audio/BXE/SFX/Ramrod/Ambience/Engine/RR_DropPodEngine.RR_DropPodEngine | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AmbientSound_6.AudioComponent0
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Engine/RR_DropPodEngine_Steam_MS.RR_DropPodEngine_Steam_MS | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AmbientSound_82.AudioComponent0
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/CommandBay/AMB_Ramrod_Cockpit_MS.AMB_Ramrod_Cockpit_MS | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Amb_IntBay_Cue2.AudioComponent0
+  Sound=SoundCue /Game/Audio/BXE/SFX/Ramrod/Ambience/Ramrod_Amb_IntBay_Cue.Ramrod_Amb_IntBay_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Amb_IntBay_Cue2_1.AudioComponent0
+  Sound=SoundCue /Game/Audio/BXE/SFX/Ramrod/Ambience/Ramrod_Amb_IntBay_Cue.Ramrod_Amb_IntBay_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Amb_IntBay_Cue2_2.AudioComponent0
+  Sound=SoundCue /Game/Audio/BXE/SFX/Ramrod/Ambience/Ramrod_Amb_IntBay_Cue.Ramrod_Amb_IntBay_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Amb_IntBay_Cue_2.AudioComponent0
+  Sound=SoundCue /Game/Audio/BXE/SFX/Ramrod/Ambience/Ramrod_Amb_IntBay_Cue.Ramrod_Amb_IntBay_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Ambience_Centrum_Cue.AudioComponent0
+  Sound=SoundCue /Game/Audio/BXE/SFX/Ramrod/Ambience/Ramrod_Ambience_Centrum_Cue.Ramrod_Ambience_Centrum_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.Ramrod_Ambience_ExtBays_Cue_2.AudioComponent0
+  Sound=SoundCue /Game/Audio/BXE/SFX/Ramrod/Ambience/Ramrod_Ambience_Cargo_Cue.Ramrod_Ambience_Cargo_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=6 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.SpaceRigAmbienceC_Cue_8.AudioComponent0
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/SpaceRigAmbienceC_Cue.SpaceRigAmbienceC_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=0 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Terminals/AMB_GlitchGenerator_MS.AMB_GlitchGenerator_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_AntigravityZone_C_1.AudioInside
+  Sound=SoundCue /Game/Audio/BXE/SFX/Equipment/GravityLift/TMP_GravityLift_Inside_Cue.TMP_GravityLift_Inside_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=0.4000000059604645 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_AntigravityZone_Ramrod_PromotionHall_C_1.AudioInside
+  Sound=SoundCue /Game/Audio/BXE/SFX/Equipment/GravityLift/TMP_GravityLift_Inside_Cue.TMP_GravityLift_Inside_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=0.4000000059604645 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_CheatConsole_0.AMB_RR_Computers_Idle_MSS
+  Sound=null | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.AudioBack
+  Sound=null | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.AudioCenter
+  Sound=null | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.AudioFront
+  Sound=null | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.AudioLeft
+  Sound=null | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.AudioRight
+  Sound=null | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EnhancementsConsole_C_1.AMB_RR_Computers_Idle_MSS
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  Sound=null | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PromotionHallMachine_C_1.PromotionMusic
+  Sound=MetaSoundSource /Game/Audio/Music/Music_02/RC_Music_Ramrod/ST_RC6_Promotion_MS.ST_RC6_Promotion_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PromotionHallMachine_C_1.RoomMusic
+  Sound=MetaSoundSource /Game/Audio/Music/Music_02/RC_Music_Ramrod/ST_RC6_MemorialHall_Loop_MS.ST_RC6_MemorialHall_Loop_MS | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Blocked_Cue
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/MOP-C/VA_MOP-C_PathBlocked_MS.VA_MOP-C_PathBlocked_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Idle_Cue
+  Sound=SoundCue /Game/Audio/BXE/SFX/Ramrod/CleanerBot/CleanerBot_Idle_Cue_TEMP.CleanerBot_Idle_Cue_TEMP | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Petted_Cue
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/MOP-C/VA_MOP-C_ReceivePets_MS.VA_MOP-C_ReceivePets_MS | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Ridden_Cue
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/MOP-C/VA_MOP-C_RiddenByReclaimer_MS.VA_MOP-C_RiddenByReclaimer_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_0.AMB_RR_Computers_Idle_MSS
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_0.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_1.AMB_RR_Computers_Idle_MSS
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_1.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.AMB_RR_Computers_Idle_MSS
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_3.AMB_RR_Computers_Idle_MSS
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_3.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  Sound=null | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  Sound=null | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Terminal_Intercom_C_0.AMB_RR_Computers_Idle_MSS
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Terminal_Manual_GEN_VARIABLE_BP_Terminal_Manual_C_CAT_216.AMB_RR_Computers_Idle_MSS
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Terminal_Manual_GEN_VARIABLE_BP_Terminal_Manual_C_CAT_218.AMB_RR_Computers_Idle_MSS
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Terminal_Manual_GEN_VARIABLE_BP_Terminal_Manual_C_CAT_220.AMB_RR_Computers_Idle_MSS
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Terminal_Manual_GEN_VARIABLE_BP_Terminal_Manual_C_CAT_222.AMB_RR_Computers_Idle_MSS
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.loadout_terminal_C_1.AMB_RR_Computers_Idle_MSS
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Ambience/Computers/AMB_RR_Computers_Idle_MSS.AMB_RR_Computers_Idle_MSS | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | FSDAudioComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.BP_Fittness_Activity_Deadlift_C_1.MS_Deadlift_MetalRattle
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Gym/Deadlift/MS_RR_Deadlift_MetalRattle.MS_RR_Deadlift_MetalRattle | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | FSDAudioComponent /Game/Maps/Spaceship/SLVL_Ramrod_GYM_Default.SLVL_Ramrod_GYM_Default:PersistentLevel.BP_Fittness_Activity_Squat_C_2.MS_Metal_Shake
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Ramrod/Gym/Squat/MS_RR_Gym_Squat_Shake_Lp.MS_RR_Gym_Squat_Shake_Lp | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.ShieldRegenAudio
+  Sound=null | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.AudioComponent_2147476499
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Environment/Droppod/Droppod_Ready_DoorInner_Close_MS.Droppod_Ready_DoorInner_Close_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=0.800000011920929
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147476156
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/IceSlide_Cue.IceSlide_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473847
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473846
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473833
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473818
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_EliteDropPod_RamRod_C_1.AudioComponent_2147473817
+  Sound=MetaSoundSource /Game/Audio/BXE/SFX/Environment/Droppod/Droppod_EscapeStage_DoorMid_Close_MS.Droppod_EscapeStage_DoorMid_Close_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473810
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PlayerController_SpaceRig_C_2147480161.AudioComponent_2147473809
+  Sound=SoundWave /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/RC_FVA_WakeUp_Cabin_Ramrod_11.RC_FVA_WakeUp_Cabin_Ramrod_11 | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=0.9200000166893005
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473808
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473807
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473806
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Stereo/FoleyBody_HandSwipe_Stereo_Cue.FoleyBody_HandSwipe_Stereo_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473801
+  Sound=SoundCue /Game/Audio/SFX/Characters/Sliding/DwarfSliding_LongLoop_01_Cue.DwarfSliding_LongLoop_01_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473798
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/FoleyBodyMoveVariation_Cue.FoleyBodyMoveVariation_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473797
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473796
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473795
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/JumpLanding/Generic/FoleyBody_Land_Stereo_Cue.FoleyBody_Land_Stereo_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473794
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473793
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473789
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473788
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473787
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473786
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473785
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473784
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473783
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473782
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473781
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473780
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473779
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473778
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT BASELINE | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473777
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/FoleyBodyMoveVariation_Cue.FoleyBodyMoveVariation_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENTS in Ramrod maps=80 (listed up to 100)
+MONITOR STARTED | interval=500ms | audio rescan=2000ms
+IMPORTANT: do not try to start a dance manually. The probe waits for E/music-zone behaviour.
+Press L after music on -> leave zone -> return to zone sequence.
+Report=D:/SteamLibrary/steamapps/common/Deep Rock Galactic RogueCore/RogueCore/Saved/RogueCore_DanceProbe_v5_2026-11-27T19-29-12-850Z.txt
+============================================================
+
+HUB EVENT audio_fade_out | 2026-11-27T19:29:31.745Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=-8.813045779265671e-14
+  PARAM[1]=-8.813045779265671e-14
+  PARAM[2]=192
+
+HUB EVENT audio_play | 2026-11-27T19:29:31.845Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_play | 2026-11-27T19:29:31.895Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Petted_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.828528186288764e-14
+
+HUB EVENT audio_stop | 2026-11-27T19:29:31.902Z
+  LABEL=Audio component Stop
+  FUNCTION=/Script/Engine.AudioComponent:Stop
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Idle_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=0
+
+HUB EVENT audio_stop | 2026-11-27T19:29:31.903Z
+  LABEL=Audio component Stop
+  FUNCTION=/Script/Engine.AudioComponent:Stop
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Ridden_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=0
+
+HUB EVENT audio_play | 2026-11-27T19:29:31.903Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Blocked_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.832951731152505e-14
+
+HUB EVENT audio_fade_in | 2026-11-27T19:29:31.904Z
+  LABEL=Audio component FadeIn
+  FUNCTION=/Script/Engine.AudioComponent:FadeIn
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Blocked_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=4
+  PARAM[0]=-8.832951731152505e-14
+  PARAM[1]=-8.832951731152505e-14
+  PARAM[2]=-8.832951731152505e-14
+  PARAM[3]=128
+
+HUB EVENT audio_play | 2026-11-27T19:29:32.377Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Idle_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.830739958720635e-14
+
+HUB EVENT audio_fade_out | 2026-11-27T19:29:32.379Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Blocked_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=-8.832951731152505e-14
+  PARAM[1]=-8.832951731152505e-14
+  PARAM[2]=128
+
+HUB EVENT audio_fade_out | 2026-11-27T19:29:32.418Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_0.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=-8.821892868993153e-14
+  PARAM[1]=-8.821892868993153e-14
+  PARAM[2]=192
+
+HUB EVENT audio_fade_out | 2026-11-27T19:29:32.750Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_3.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=-8.80862223440193e-14
+  PARAM[1]=-8.80862223440193e-14
+  PARAM[2]=64
+
+HUB EVENT audio_play | 2026-11-27T19:29:35.368Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** AUDIO STATE CHANGE #1 | 2026-11-27T19:29:35.750Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Ramrod_CleanerBot_Object_C_1.Blocked_Cue
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/MOP-C/VA_MOP-C_PathBlocked_MS.VA_MOP-C_PathBlocked_MS | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=8 | Source=timer
+
+*** AUDIO STATE CHANGE #2 | 2026-11-27T19:29:35.752Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_0.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=8 | Source=timer
+
+*** AUDIO STATE CHANGE #3 | 2026-11-27T19:29:35.753Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=8 | Source=timer
+
+*** AUDIO STATE CHANGE #4 | 2026-11-27T19:29:35.754Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_3.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=8 | Source=timer
+
+*** AUDIO STATE CHANGE #5 | 2026-11-27T19:29:35.755Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147476156
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/IceSlide_Cue.IceSlide_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=8 | Source=timer
+
+*** AUDIO STATE CHANGE #6 | 2026-11-27T19:29:35.757Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_PlayerController_SpaceRig_C_2147480161.AudioComponent_2147473809
+  Sound=SoundWave /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/RC_FVA_WakeUp_Cabin_Ramrod_11.RC_FVA_WakeUp_Cabin_Ramrod_11 | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=0.9200000166893005
+  Poll=8 | Source=timer
+
+HUB EVENT audio_set_sound | 2026-11-27T19:29:36.220Z
+  LABEL=Audio component sound assigned
+  FUNCTION=/Script/Engine.AudioComponent:SetSound
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_RnB_Soul_V1_Cue.RC_Jukebox_RnB_Soul_V1_Cue
+
+HUB EVENT audio_play | 2026-11-27T19:29:36.222Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5636939037190153e+23
+
+HUB EVENT audio_set_sound | 2026-11-27T19:29:36.223Z
+  LABEL=Audio component sound assigned
+  FUNCTION=/Script/Engine.AudioComponent:SetSound
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_RnB_Soul_V1_Cue.RC_Jukebox_RnB_Soul_V1_Cue
+
+HUB EVENT audio_play | 2026-11-27T19:29:36.224Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.80641046197006e-14
+
+HUB EVENT audio_set_sound | 2026-11-27T19:29:36.224Z
+  LABEL=Audio component sound assigned
+  FUNCTION=/Script/Engine.AudioComponent:SetSound
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_RnB_Soul_V1_Cue.RC_Jukebox_RnB_Soul_V1_Cue
+
+HUB EVENT audio_play | 2026-11-27T19:29:36.225Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.80419868953819e-14
+
+*** DANCE STATE CHANGE #1 | 2026-11-27T19:29:36.701Z ***
+  Reclaimer=Retcon | Class=BlueprintGeneratedClass /Game/Character/Reclaimers/BP_RetconCharacter.BP_RetconCharacter_C
+  Actor=BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039
+  DanceMove: -1 -> 12
+  IsDancing: false -> true
+  Poll=10 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:29:36.878Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_play | 2026-11-27T19:29:37.625Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** AUDIO STATE CHANGE #7 | 2026-11-27T19:29:37.754Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  Sound=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_RnB_Soul_V1_Cue.RC_Jukebox_RnB_Soul_V1_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=12 | Source=timer
+
+*** AUDIO STATE CHANGE #8 | 2026-11-27T19:29:37.756Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  Sound=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_RnB_Soul_V1_Cue.RC_Jukebox_RnB_Soul_V1_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=12 | Source=timer
+
+*** AUDIO STATE CHANGE #9 | 2026-11-27T19:29:37.757Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  Sound=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_RnB_Soul_V1_Cue.RC_Jukebox_RnB_Soul_V1_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=12 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:29:38.886Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_play | 2026-11-27T19:29:39.645Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** AUDIO STATE CHANGE #10 | 2026-11-27T19:29:39.774Z ***
+
+HUB EVENT audio_play | 2026-11-27T19:29:40.397Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** DANCE STATE CHANGE #2 | 2026-11-27T19:29:41.727Z ***
+  Reclaimer=Retcon | Class=BlueprintGeneratedClass /Game/Character/Reclaimers/BP_RetconCharacter.BP_RetconCharacter_C
+  Actor=BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039
+  DanceMove: 12 -> -1
+  IsDancing: true -> false
+  Poll=20 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:29:42.387Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.813045779265671e-14
+
+HUB EVENT audio_play | 2026-11-27T19:29:42.410Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_play | 2026-11-27T19:29:43.009Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_3.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.80862223440193e-14
+
+*** AUDIO STATE CHANGE #11 | 2026-11-27T19:29:43.793Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=24 | Source=timer
+
+*** AUDIO STATE CHANGE #12 | 2026-11-27T19:29:43.794Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_3.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=24 | Source=timer
+
+*** AUDIO STATE CHANGE #13 | 2026-11-27T19:29:43.796Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147476156
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/IceSlide_Cue.IceSlide_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=24 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:29:43.914Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_play | 2026-11-27T19:29:44.009Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_1.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.817469324129412e-14
+
+HUB EVENT audio_play | 2026-11-27T19:29:45.421Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** AUDIO STATE CHANGE #14 | 2026-11-27T19:29:45.811Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_1.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=28 | Source=timer
+
+*** AUDIO STATE CHANGE #15 | 2026-11-27T19:29:45.813Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147476156
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/IceSlide_Cue.IceSlide_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=28 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:29:46.794Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_0.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.821892868993153e-14
+
+HUB EVENT audio_fade_out | 2026-11-27T19:29:47.059Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=-8.813045779265671e-14
+  PARAM[1]=-8.813045779265671e-14
+  PARAM[2]=192
+
+HUB EVENT audio_fade_out | 2026-11-27T19:29:47.165Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_3.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=-8.80862223440193e-14
+  PARAM[1]=-8.80862223440193e-14
+  PARAM[2]=64
+
+HUB EVENT audio_play | 2026-11-27T19:29:47.435Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** AUDIO STATE CHANGE #16 | 2026-11-27T19:29:47.817Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_0.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=32 | Source=timer
+
+*** AUDIO STATE CHANGE #17 | 2026-11-27T19:29:47.818Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=32 | Source=timer
+
+*** AUDIO STATE CHANGE #18 | 2026-11-27T19:29:47.819Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_3.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=32 | Source=timer
+
+*** AUDIO STATE CHANGE #19 | 2026-11-27T19:29:47.820Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147476156
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/IceSlide_Cue.IceSlide_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=32 | Source=timer
+
+HUB EVENT audio_fade_out | 2026-11-27T19:29:48.186Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_1.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=-8.817469324129412e-14
+  PARAM[1]=-8.817469324129412e-14
+  PARAM[2]=64
+
+HUB EVENT audio_play | 2026-11-27T19:29:48.188Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** DANCE STATE CHANGE #3 | 2026-11-27T19:29:48.273Z ***
+  Reclaimer=Retcon | Class=BlueprintGeneratedClass /Game/Character/Reclaimers/BP_RetconCharacter.BP_RetconCharacter_C
+  Actor=BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039
+  DanceMove: -1 -> 2
+  IsDancing: false -> true
+  Poll=33 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:29:49.693Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** AUDIO STATE CHANGE #20 | 2026-11-27T19:29:49.836Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_1.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=36 | Source=timer
+
+*** AUDIO STATE CHANGE #21 | 2026-11-27T19:29:49.838Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147476156
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/IceSlide_Cue.IceSlide_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=36 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:29:50.953Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_fade_out | 2026-11-27T19:29:51.069Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_0.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=-8.821892868993153e-14
+  PARAM[1]=-8.821892868993153e-14
+  PARAM[2]=192
+
+HUB EVENT audio_play | 2026-11-27T19:29:51.707Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** AUDIO STATE CHANGE #22 | 2026-11-27T19:29:51.845Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_0.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=40 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:29:53.209Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** AUDIO STATE CHANGE #23 | 2026-11-27T19:29:53.855Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473777
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/FoleyBodyMoveVariation_Cue.FoleyBodyMoveVariation_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=44 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:29:54.713Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** DANCE STATE CHANGE #4 | 2026-11-27T19:29:55.810Z ***
+  Reclaimer=Retcon | Class=BlueprintGeneratedClass /Game/Character/Reclaimers/BP_RetconCharacter.BP_RetconCharacter_C
+  Actor=BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039
+  DanceMove: 2 -> -1
+  IsDancing: true -> false
+  Poll=48 | Source=timer
+
+*** AUDIO STATE CHANGE #24 | 2026-11-27T19:29:55.865Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147476156
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/IceSlide_Cue.IceSlide_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=48 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:29:57.478Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** AUDIO STATE CHANGE #25 | 2026-11-27T19:29:57.884Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147476156
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/IceSlide_Cue.IceSlide_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=52 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:29:57.910Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.813045779265671e-14
+
+HUB EVENT audio_play | 2026-11-27T19:29:58.746Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** DANCE STATE CHANGE #5 | 2026-11-27T19:29:59.329Z ***
+  Reclaimer=Retcon | Class=BlueprintGeneratedClass /Game/Character/Reclaimers/BP_RetconCharacter.BP_RetconCharacter_C
+  Actor=BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039
+  DanceMove: -1 -> 3
+  IsDancing: false -> true
+  Poll=55 | Source=timer
+
+*** AUDIO STATE CHANGE #26 | 2026-11-27T19:29:59.886Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=56 | Source=timer
+
+*** AUDIO STATE CHANGE #27 | 2026-11-27T19:29:59.888Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_3.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=56 | Source=timer
+
+*** AUDIO STATE CHANGE #28 | 2026-11-27T19:29:59.889Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147476156
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/IceSlide_Cue.IceSlide_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=56 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:29:59.898Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_3.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.80862223440193e-14
+
+HUB EVENT audio_play | 2026-11-27T19:30:00.251Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** DANCE STATE CHANGE #6 | 2026-11-27T19:30:00.834Z ***
+  Reclaimer=Retcon | Class=BlueprintGeneratedClass /Game/Character/Reclaimers/BP_RetconCharacter.BP_RetconCharacter_C
+  Actor=BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039
+  DanceMove: 3 -> -1
+  IsDancing: true -> false
+  Poll=58 | Source=timer
+
+HUB EVENT audio_fade_out | 2026-11-27T19:30:00.841Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=2.5636939037190153e+23
+  PARAM[1]=2.5636939037190153e+23
+  PARAM[2]=64
+
+HUB EVENT audio_fade_out | 2026-11-27T19:30:00.842Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=1
+  PARAM[1]=1
+  PARAM[2]=0
+
+HUB EVENT audio_fade_out | 2026-11-27T19:30:00.844Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=1
+  PARAM[1]=1
+  PARAM[2]=0
+
+HUB EVENT audio_play | 2026-11-27T19:30:01.010Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_play | 2026-11-27T19:30:01.616Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_0.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.821892868993153e-14
+
+HUB EVENT audio_play | 2026-11-27T19:30:01.765Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** AUDIO STATE CHANGE #29 | 2026-11-27T19:30:01.901Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_0.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=60 | Source=timer
+
+*** AUDIO STATE CHANGE #30 | 2026-11-27T19:30:01.904Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147476156
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/IceSlide_Cue.IceSlide_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=60 | Source=timer
+
+HUB EVENT audio_set_sound | 2026-11-27T19:30:02.500Z
+  LABEL=Audio component sound assigned
+  FUNCTION=/Script/Engine.AudioComponent:SetSound
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_JukeBox_Soul_Wait_V1_Cue.RC_JukeBox_Soul_Wait_V1_Cue
+
+HUB EVENT audio_play | 2026-11-27T19:30:02.502Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5636939037190153e+23
+
+HUB EVENT audio_set_sound | 2026-11-27T19:30:02.502Z
+  LABEL=Audio component sound assigned
+  FUNCTION=/Script/Engine.AudioComponent:SetSound
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_JukeBox_Soul_Wait_V1_Cue.RC_JukeBox_Soul_Wait_V1_Cue
+
+HUB EVENT audio_play | 2026-11-27T19:30:02.503Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.80641046197006e-14
+
+HUB EVENT audio_set_sound | 2026-11-27T19:30:02.504Z
+  LABEL=Audio component sound assigned
+  FUNCTION=/Script/Engine.AudioComponent:SetSound
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_JukeBox_Soul_Wait_V1_Cue.RC_JukeBox_Soul_Wait_V1_Cue
+
+HUB EVENT audio_play | 2026-11-27T19:30:02.506Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.80419868953819e-14
+
+HUB EVENT audio_fade_out | 2026-11-27T19:30:02.688Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=-8.813045779265671e-14
+  PARAM[1]=-8.813045779265671e-14
+  PARAM[2]=192
+
+*** DANCE STATE CHANGE #7 | 2026-11-27T19:30:02.847Z ***
+  Reclaimer=Retcon | Class=BlueprintGeneratedClass /Game/Character/Reclaimers/BP_RetconCharacter.BP_RetconCharacter_C
+  Actor=BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039
+  DanceMove: -1 -> 16
+  IsDancing: false -> true
+  Poll=62 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:30:03.029Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_1.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.817469324129412e-14
+
+HUB EVENT audio_fade_out | 2026-11-27T19:30:03.528Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=2.5636939037190153e+23
+  PARAM[1]=2.5636939037190153e+23
+  PARAM[2]=64
+
+HUB EVENT audio_fade_out | 2026-11-27T19:30:03.529Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=1
+  PARAM[1]=1
+  PARAM[2]=0
+
+HUB EVENT audio_fade_out | 2026-11-27T19:30:03.529Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=1
+  PARAM[1]=1
+  PARAM[2]=0
+
+*** DANCE STATE CHANGE #8 | 2026-11-27T19:30:03.857Z ***
+  Reclaimer=Retcon | Class=BlueprintGeneratedClass /Game/Character/Reclaimers/BP_RetconCharacter.BP_RetconCharacter_C
+  Actor=BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039
+  DanceMove: 16 -> -1
+  IsDancing: true -> false
+  Poll=64 | Source=timer
+
+*** AUDIO STATE CHANGE #31 | 2026-11-27T19:30:03.919Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  Sound=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_JukeBox_Soul_Wait_V1_Cue.RC_JukeBox_Soul_Wait_V1_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=64 | Source=timer
+
+*** AUDIO STATE CHANGE #32 | 2026-11-27T19:30:03.922Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_1.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=64 | Source=timer
+
+*** AUDIO STATE CHANGE #33 | 2026-11-27T19:30:03.924Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=64 | Source=timer
+
+*** AUDIO STATE CHANGE #34 | 2026-11-27T19:30:03.925Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  Sound=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_JukeBox_Soul_Wait_V1_Cue.RC_JukeBox_Soul_Wait_V1_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=64 | Source=timer
+
+*** AUDIO STATE CHANGE #35 | 2026-11-27T19:30:03.926Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  Sound=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_JukeBox_Soul_Wait_V1_Cue.RC_JukeBox_Soul_Wait_V1_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=64 | Source=timer
+
+*** DANCE STATE CHANGE #9 | 2026-11-27T19:30:04.357Z ***
+  Reclaimer=Retcon | Class=BlueprintGeneratedClass /Game/Character/Reclaimers/BP_RetconCharacter.BP_RetconCharacter_C
+  Actor=BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039
+  DanceMove: -1 -> 11
+  IsDancing: false -> true
+  Poll=65 | Source=timer
+
+HUB EVENT audio_set_sound | 2026-11-27T19:30:04.364Z
+  LABEL=Audio component sound assigned
+  FUNCTION=/Script/Engine.AudioComponent:SetSound
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_Jazz_V2_Cue.RC_Jukebox_Jazz_V2_Cue
+
+HUB EVENT audio_play | 2026-11-27T19:30:04.366Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5636939037190153e+23
+
+HUB EVENT audio_set_sound | 2026-11-27T19:30:04.367Z
+  LABEL=Audio component sound assigned
+  FUNCTION=/Script/Engine.AudioComponent:SetSound
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_Jazz_V2_Cue.RC_Jukebox_Jazz_V2_Cue
+
+HUB EVENT audio_play | 2026-11-27T19:30:04.367Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.80641046197006e-14
+
+HUB EVENT audio_set_sound | 2026-11-27T19:30:04.368Z
+  LABEL=Audio component sound assigned
+  FUNCTION=/Script/Engine.AudioComponent:SetSound
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_Jazz_V2_Cue.RC_Jukebox_Jazz_V2_Cue
+
+HUB EVENT audio_play | 2026-11-27T19:30:04.369Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.80419868953819e-14
+
+HUB EVENT audio_play | 2026-11-27T19:30:04.518Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_fade_out | 2026-11-27T19:30:04.782Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_3.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=-8.80862223440193e-14
+  PARAM[1]=-8.80862223440193e-14
+  PARAM[2]=64
+
+HUB EVENT audio_fade_out | 2026-11-27T19:30:05.501Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=2.5636939037190153e+23
+  PARAM[1]=2.5636939037190153e+23
+  PARAM[2]=64
+
+HUB EVENT audio_fade_out | 2026-11-27T19:30:05.503Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=1
+  PARAM[1]=1
+  PARAM[2]=0
+
+HUB EVENT audio_fade_out | 2026-11-27T19:30:05.503Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=1
+  PARAM[1]=1
+  PARAM[2]=0
+
+*** DANCE STATE CHANGE #10 | 2026-11-27T19:30:05.868Z ***
+  Reclaimer=Retcon | Class=BlueprintGeneratedClass /Game/Character/Reclaimers/BP_RetconCharacter.BP_RetconCharacter_C
+  Actor=BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039
+  DanceMove: 11 -> -1
+  IsDancing: true -> false
+  Poll=68 | Source=timer
+
+*** AUDIO STATE CHANGE #36 | 2026-11-27T19:30:05.930Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  Sound=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_Jazz_V2_Cue.RC_Jukebox_Jazz_V2_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=68 | Source=timer
+
+*** AUDIO STATE CHANGE #37 | 2026-11-27T19:30:05.934Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_3.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=68 | Source=timer
+
+*** AUDIO STATE CHANGE #38 | 2026-11-27T19:30:05.936Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  Sound=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_Jazz_V2_Cue.RC_Jukebox_Jazz_V2_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=68 | Source=timer
+
+*** AUDIO STATE CHANGE #39 | 2026-11-27T19:30:05.936Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  Sound=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_Jazz_V2_Cue.RC_Jukebox_Jazz_V2_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=68 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:30:06.021Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_set_sound | 2026-11-27T19:30:06.111Z
+  LABEL=Audio component sound assigned
+  FUNCTION=/Script/Engine.AudioComponent:SetSound
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_Folk_V2_Cue.RC_Jukebox_Folk_V2_Cue
+
+HUB EVENT audio_play | 2026-11-27T19:30:06.113Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5636939037190153e+23
+
+HUB EVENT audio_set_sound | 2026-11-27T19:30:06.114Z
+  LABEL=Audio component sound assigned
+  FUNCTION=/Script/Engine.AudioComponent:SetSound
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_Folk_V2_Cue.RC_Jukebox_Folk_V2_Cue
+
+HUB EVENT audio_play | 2026-11-27T19:30:06.115Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.80641046197006e-14
+
+HUB EVENT audio_set_sound | 2026-11-27T19:30:06.116Z
+  LABEL=Audio component sound assigned
+  FUNCTION=/Script/Engine.AudioComponent:SetSound
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_Folk_V2_Cue.RC_Jukebox_Folk_V2_Cue
+
+HUB EVENT audio_play | 2026-11-27T19:30:06.116Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.80419868953819e-14
+
+*** DANCE STATE CHANGE #11 | 2026-11-27T19:30:06.370Z ***
+  Reclaimer=Retcon | Class=BlueprintGeneratedClass /Game/Character/Reclaimers/BP_RetconCharacter.BP_RetconCharacter_C
+  Actor=BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039
+  DanceMove: -1 -> 17
+  IsDancing: false -> true
+  Poll=69 | Source=timer
+
+HUB EVENT audio_fade_out | 2026-11-27T19:30:06.598Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_0.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=-8.821892868993153e-14
+  PARAM[1]=-8.821892868993153e-14
+  PARAM[2]=192
+
+HUB EVENT audio_play | 2026-11-27T19:30:06.780Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_fade_out | 2026-11-27T19:30:07.780Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_1.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=-8.817469324129412e-14
+  PARAM[1]=-8.817469324129412e-14
+  PARAM[2]=64
+
+*** AUDIO STATE CHANGE #40 | 2026-11-27T19:30:07.936Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_JukeBox_C_1.JukeBox_Random_Cue
+  Sound=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_Folk_V2_Cue.RC_Jukebox_Folk_V2_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=72 | Source=timer
+
+*** AUDIO STATE CHANGE #41 | 2026-11-27T19:30:07.938Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_0.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=72 | Source=timer
+
+*** AUDIO STATE CHANGE #42 | 2026-11-27T19:30:07.939Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_1.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=72 | Source=timer
+
+*** AUDIO STATE CHANGE #43 | 2026-11-27T19:30:07.941Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_2.JukeBox_Random_Cue
+  Sound=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_Folk_V2_Cue.RC_Jukebox_Folk_V2_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=72 | Source=timer
+
+*** AUDIO STATE CHANGE #44 | 2026-11-27T19:30:07.942Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_Speaker_C_3.JukeBox_Random_Cue
+  Sound=SoundCue /Game/Audio/Music/JukeBox/NewMusic_RC_2026/RC_Jukebox_Folk_V2_Cue.RC_Jukebox_Folk_V2_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=72 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:30:08.037Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_play | 2026-11-27T19:30:08.793Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_play | 2026-11-27T19:30:10.291Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_play | 2026-11-27T19:30:11.049Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_play | 2026-11-27T19:30:12.315Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_play | 2026-11-27T19:30:12.769Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=-8.813045779265671e-14
+
+HUB EVENT audio_play | 2026-11-27T19:30:13.067Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_play | 2026-11-27T19:30:13.826Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** AUDIO STATE CHANGE #45 | 2026-11-27T19:30:13.973Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=true | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=84 | Source=timer
+
+HUB EVENT audio_play | 2026-11-27T19:30:14.574Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+HUB EVENT audio_play | 2026-11-27T19:30:15.330Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+CHECKPOINT | 2026-11-27T19:30:15.520Z
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473776
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473775
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473774
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/JumpLanding/Generic/FoleyBody_Land_Stereo_Cue.FoleyBody_Land_Stereo_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473773
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/Gantry/Footsteps_Gantry_Cue.Footsteps_Gantry_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473772
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473771
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473770
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473764
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473763
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473762
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473761
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473760
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473753
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473752
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473751
+  Sound=SoundWave /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/RC_FVA_Jukebox_05.RC_FVA_Jukebox_05 | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=0.9200000166893005
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473750
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473749
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473748
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473747
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473735
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473734
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473733
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473732
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473731
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473730
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473729
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473728
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473726
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473725
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473724
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473723
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473722
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473721
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473720
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473719
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473718
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473717
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/FoleyBodyMoveVariation_Cue.FoleyBodyMoveVariation_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473716
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473714
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473713
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/JumpLanding/Generic/FoleyBody_Land_Stereo_Cue.FoleyBody_Land_Stereo_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473712
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_Land_Cue.FoleyBody_Land_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473711
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473710
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473708
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473706
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473704
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473701
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473699
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473698
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473697
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Omega/VA_Omega_CommentingOnDancing_12_MS.VA_Omega_CommentingOnDancing_12_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473695
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473694
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473693
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473692
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473691
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473690
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473689
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473688
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473687
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473686
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473685
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473684
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473683
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473681
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/FoleyBodyMoveVariation_Cue.FoleyBodyMoveVariation_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473680
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473679
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473678
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/JumpLanding/Generic/FoleyBody_Land_Stereo_Cue.FoleyBody_Land_Stereo_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473677
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473676
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_Land_Cue.FoleyBody_Land_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473675
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473674
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473673
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473672
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473671
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473669
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473668
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473667
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473666
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473665
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473664
+  Sound=SoundCue /Game/Audio/SFX/Characters/Footsteps/EpoxyFloor/Footsteps_EpoxyFloor_Cue.Footsteps_EpoxyFloor_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473663
+  Sound=SoundWave /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/RC_FVA_Jukebox_34.RC_FVA_Jukebox_34 | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=0.9200000166893005
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473662
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473661
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473660
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473659
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473658
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473657
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_BodyMove_Cue.FoleyBody_BodyMove_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473656
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473655
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473654
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473653
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473651
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473650
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473649
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473648
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473647
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473646
+  Sound=MetaSoundSource /Game/Audio/Characters/Voices/Dwarves/Dwarf_02/NonShouts/Running/RC_FVA_Running_Loop_MS.RC_FVA_Running_Loop_MS | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473645
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473644
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473643
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+polls=87 | character state changes=11 | audio changes=45 | overlap events=0 | hooks registered=13 | hook calls captured=94 | ignored outside hub=0
+CHARACTER BASELINE | 2026-11-27T19:30:16.417Z
+  Reclaimer=Retcon | Class=BlueprintGeneratedClass /Game/Character/Reclaimers/BP_RetconCharacter.BP_RetconCharacter_C
+  Actor=BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147473399
+  DanceMove=0 | IsDancing=false
+  Source=timer
+
+HUB EVENT audio_fade_out | 2026-11-27T19:30:16.423Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147473399.ShieldRegenAudio
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=-3.4142794902436435e-7
+  PARAM[1]=-3.4142794902436435e-7
+  PARAM[2]=128
+
+HUB EVENT audio_play | 2026-11-27T19:30:16.835Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
+
+*** DANCE STATE CHANGE #12 | 2026-11-27T19:30:16.927Z ***
+  Reclaimer=Retcon | Class=BlueprintGeneratedClass /Game/Character/Reclaimers/BP_RetconCharacter.BP_RetconCharacter_C
+  Actor=BP_RetconCharacter_C /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147473399
+  DanceMove: 0 -> -1
+  IsDancing: false -> false
+  Poll=90 | Source=timer
+
+HUB EVENT audio_fade_out | 2026-11-27T19:30:17.598Z
+  LABEL=Audio component FadeOut
+  FUNCTION=/Script/Engine.AudioComponent:FadeOut
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=3
+  PARAM[0]=-8.813045779265671e-14
+  PARAM[1]=-8.813045779265671e-14
+  PARAM[2]=192
+
+*** AUDIO STATE CHANGE #46 | 2026-11-27T19:30:17.987Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RamrodSpaceRig_Cabin01_C_2.SimpleConstant_steam_cue
+  Sound=SoundCue /Game/Audio/SFX/SpaceRig/Fan1_Cue.Fan1_Cue | bIsActive=false | bIsPlaying=null | Auto=true | Volume=1 | Pitch=1
+  Poll=92 | Source=timer
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473301
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147473399.AudioComponent_2147473302
+  Sound=SoundCue /Game/Audio/SFX/VictoryPoseSFX/CutSceneSFX_FootstepsMetal_Cue.CutSceneSFX_FootstepsMetal_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=0.30000001192092896 | Pitch=1
+
+*** AUDIO STATE CHANGE #47 | 2026-11-27T19:30:17.990Z ***
+  Component=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473638
+  Sound=SoundWave /Game/Audio/Characters/Voices/Dwarves/Dwarf_01/RC_Speak/RC_VA_PlatformSetup_03.RC_VA_PlatformSetup_03 | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+  Poll=92 | Source=timer
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473636
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147473399.AudioComponent_2147473377
+  Sound=SoundCue /Game/Audio/BXE/SFX/ScreenPoses/CharSelection_Poses/Retcon/Pose_Retcon_IdleBreakA_Cue.Pose_Retcon_IdleBreakA_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147477039.AudioComponent_2147473378
+  Sound=SoundCue /Game/Audio/SFX/Characters/FoleyBodyMoves/Mono/FoleyBody_HandSwipe_Cue.FoleyBody_HandSwipe_Cue | bIsActive=true | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147473399.ShieldRegenAudio
+  Sound=null | bIsActive=false | bIsPlaying=null | Auto=false | Volume=1 | Pitch=1
+AUDIO COMPONENT APPEARED/CHANGED | AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.BP_RetconCharacter_C_2147473399.AudioComponent_2147473379
+  Sound=SoundCue /Game/Audio/SFX/VictoryPoseSFX/CutSceneSFX_FoleyH_1_Cue.CutSceneSFX_FoleyH_1_Cue | bIsActive=false | bIsPlaying=null | Auto=false | Volume=0.5 | Pitch=1
+
+HUB EVENT audio_play | 2026-11-27T19:30:18.110Z
+  LABEL=Audio component Play
+  FUNCTION=/Script/Engine.AudioComponent:Play
+  SELF=AudioComponent /Game/Maps/Spaceship/LVL_Ramrod_MAIN.LVL_Ramrod_MAIN:PersistentLevel.AC_AMB_GlitchGenerator_C_1.AMB_GlitchGenerator_MS
+  SELF CLASS=Class /Script/Engine.AudioComponent
+  PARAM COUNT=1
+  PARAM[0]=2.5695738033925102e+23
